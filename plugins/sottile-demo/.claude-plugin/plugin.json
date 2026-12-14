@@ -1,0 +1,6 @@
+{
+  "name": "sottile-demo",
+  "version": "1.0.0",
+  "description": "Agente da empresa Sottile Demo: clientes, pedidos, estoque, títulos, notas e procedimentos, com permissões por pessoa.",
+  "author": { "name": "Lumetra" }
+}
