@@ -22,8 +22,12 @@ Depois, no Claude Code: `/mcp` → `plugin:sottile-demo:empresa` → Authenticat
 
 ### Claude Desktop
 
-**+ → Add plugins** → adicione o marketplace `Lumetra-Company/lumetra-plugins` → instale
-`sottile-demo` → em Configurações → Plugins, clique em **Vincular** no conector `empresa` e entre com o Google.
+Configurações → **Plugins** → **Adicionar → Adicionar marketplace** → cole
+`Lumetra-Company/lumetra-plugins` → **Sincronizar**. O Claude avisa para só adicionar marketplaces de
+confiança: é o aviso padrão. No plugin **Sottile demo**, clique em **Adicionar a este computador**;
+depois, em **Conectores → empresa**, clique em **Vincular** e entre com o Google.
+
+O plugin fica instalado só naquele computador.
 
 ### claude.ai (navegador e celular)
 
