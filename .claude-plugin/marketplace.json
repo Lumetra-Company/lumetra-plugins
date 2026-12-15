@@ -7,7 +7,7 @@
       "name": "sottile-demo",
       "source": "./plugins/sottile-demo",
       "description": "Agente da empresa Sottile Demo: clientes, pedidos, estoque, títulos, notas e procedimentos, com permissões por pessoa.",
-      "version": "1.0.1"
+      "version": "1.0.2"
     }
   ]
 }

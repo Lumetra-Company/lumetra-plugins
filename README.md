@@ -33,7 +33,7 @@ O plugin fica instalado só naquele computador.
 ### claude.ai (navegador e celular)
 
 Configurações → Conectores → **Adicionar conector personalizado**:
-URL `https://demo.187-41-113-93.sslip.io/mcp`, nome "Sottile Demo", sem Client ID.
+URL `https://demo.lumetracompany.com/mcp`, nome "Sottile Demo", sem Client ID.
 
 ## Testar
 
