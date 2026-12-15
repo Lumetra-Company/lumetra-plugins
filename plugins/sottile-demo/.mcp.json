@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "empresa": {
+    "sottile-demo": {
       "type": "http",
       "url": "https://demo.187-41-113-93.sslip.io/mcp"
     }
